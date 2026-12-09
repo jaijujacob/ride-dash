@@ -24,8 +24,7 @@ Ride-Dash runs on Android phones (Android 8 or newer) and also as the home scree
 ## Learn more
 
 - [User guide](user-guide.html)
-- [Privacy policy](privacy-policy.html) (Android)
-- [Privacy policy for iPhone](privacy-policy-ios.html)
+- [Privacy policy](privacy-policy.html)
 
 ## Feedback and feature requests
 
