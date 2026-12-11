@@ -13,13 +13,24 @@ works on the device; no account needed.
 
 ![Ride-Dash in the Duo layout](images/manual/duo_white_driving_1600x720.png)
 
-**Contents:** [What's new](#whats-new-in-1180) · [1 Installing](#1-installing) · [2 First start](#2-first-start) ·
+**Contents:** [What's new](#whats-new-in-1190) · [1 Installing](#1-installing) · [2 First start](#2-first-start) ·
 [3 The dashboard](#3-the-dashboard) · [4 Layouts and colours](#4-layouts-and-colours) · [5 Speed and speed limits](#5-speed-and-speed-limits) ·
 [6 Driving mode, terrain and road info](#6-driving-mode-terrain-and-road-info) · [7 Map](#7-map) ·
 [8 Places on the map](#8-places-on-the-map) · [9 Music](#9-music) · [10 Trips](#10-trips) ·
 [11 Breaks](#11-break-reminder) · [12 Speed breakers and road reports](#12-speed-breakers-and-road-reports) · [13 Voice alerts](#13-voice-alerts) ·
 [14 Where's my car](#14-wheres-my-car) · [15 Settings](#15-settings-reference) ·
 [16 Export and storage](#16-export-storage-and-deleting-data) · [17 Group ride](#17-group-ride) · [18 Troubleshooting](#18-troubleshooting)
+
+## What's new in 1.19.0
+
+- **Riders stand out on the map:** each rider is a small dot with a ring pulsing out in their colour, and the ride's
+  leader has an upward arrowhead above their dot (section 17). Prefer it still? *Settings › Group ride › Pulsing rider
+  markers*.
+- **"You're going ahead of the team":** if you ride more than 300 m in front of the leader, Ride-Dash tells you once
+  (banner and voice), so the group stays together behind the leader.
+- **Less battery while parked:** the map no longer redraws for GPS jitter while you stand still, and the portrait
+  dashboard no longer redraws itself all the time.
+- Dialog buttons and Settings options fit every screen without breaking words; long dialogs scroll.
 
 ## What's new in 1.18.1
 
@@ -802,7 +813,9 @@ The last 10 spots are in *Settings › Trip & speed › Parking history* and in 
 
 Friends riding or driving together see each other live on the map, get alerts and can call each other. No account:
 you join by a link, a QR code or a 6-character code. All controls are on the **full-screen map** (the expand button);
-the dashboard's own map shows the riders as small coloured dots.
+the dashboard's own map shows the riders as small coloured dots. Each live rider's dot sends out a ring in their colour
+every few seconds (a rider whose position is old shows faded, without it), and the **leader** has an upward arrowhead
+above their dot.
 
 **Create a group ride.** Group button on the full-screen map › **Create group ride** › **New plan** or **Use a saved
 plan**. Enter the ride name, your name and phone number (shown to the group so they can call you), then plan the ride:
@@ -830,7 +843,8 @@ another one at the planned start.
 stop with its distance and arrival time, and the destination's distance and arrival time (including the planned stop
 time). Tap a rider for **Call**, **WhatsApp** or **Follow on map**. Alerts appear at the top and are spoken: "Anu is 2 km
 behind", "… has stopped", "… has lost signal", "… reached the regroup point", "… reached the lunch stop", "… left the
-group ride" — switch each in *Settings › Group ride*. The leader can set a **regroup point** or **destination** by
+group ride", and on your own phone "You're going ahead of the team" when you ride more than 300 m in front of the
+leader (once; again only after you've dropped back) — switch each in *Settings › Group ride*. The leader can set a **regroup point** or **destination** by
 pressing and holding the map.
 
 **Reports and rider alerts.** While the ride runs, whatever anyone in the group reports (section 12) shows on everyone's
